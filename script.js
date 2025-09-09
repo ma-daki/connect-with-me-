@@ -1,3 +1,17 @@
+setTimeout(() => {
+    const loadingScreen = document.getElementById('loadingScreen');
+    const mainApp = document.getElementById('mainApp');
+    
+    // Hide loading screen
+    loadingScreen.classList.add('hide');
+    
+    // Show main app after loading screen fades out
+    setTimeout(() => {
+        mainApp.classList.add('show');
+        loadingScreen.style.display = 'none';
+    }, 500);
+}, 2000);
+
 class RosesGrillsApp {
     constructor() {
         this.init();
